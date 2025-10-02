@@ -1,0 +1,990 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Abhaya Libre', serif;
+  font-weight: 700;
+  color: #fff;
+  background-color: #2c1e1a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  background: #7C614A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 30px;
+  position: fixed;  
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;     
+}
+
+body {
+  padding-top: 80px; 
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 40px; 
+  font-weight: bold;
+  color: #fff;
+  font-family: 'Stardos Stencil', serif;
+}
+
+.logo img {
+  height: 63px;
+  margin-right: 5px;
+  border-radius: 20px;
+  border: 2px solid #000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 35px; 
+  padding-right: 10px;
+}
+
+.nav-links li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li.search img {
+  margin-right: -30px;
+  height: 37px; 
+  width: auto;
+  vertical-align: middle;
+}
+
+.nav-links li.account img {
+  margin-left: -18px; 
+  height: 47px;
+  width: auto;
+  vertical-align: middle;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 35px; 
+  display: flex;
+  align-items: center;
+  font-weight: 200;
+}
+
+
+.navbar .nav-links a {
+  transition: transform 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+}
+
+.navbar .nav-links a:hover {
+  transform: scale(1.05);
+  color: #FFD700; 
+}
+
+.navbar .nav-links a:active {
+  transform: scale(1.1);
+  color: #FFA500;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  height: 100vh;
+  padding: 0 80px 190px;
+  text-align: left;
+  background: url("../images/home/coffee_logo_bg.png") no-repeat center center/cover;
+}
+
+.hero-content h1 {
+  font-family: 'Rasa', serif;
+  font-size: 117px;
+  font-weight: 900;
+  margin-bottom: -24px;
+  margin-left: -15px;
+}
+
+.hero-content p {
+  font-family: 'Rasa', serif;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0 4px 48px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 25px;
+}
+
+.btn {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 14px 32px;
+  border: 0.5px solid #fff;
+  border-radius: 25px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn.yellow {
+  background: linear-gradient(to right, #806C08, #1A1602);
+}
+
+.btn.brown {
+  background: linear-gradient(to right, #453318, #1A1602);
+}
+
+/* Hero buttons */
+.hero .btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.hero .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Click/active effect */
+.hero .btn:active {
+  transform: scale(1.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* Holiday Special Section */
+.holiday-section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  min-height: 100vh;
+  background: url("../images/home/second_bg.png") no-repeat center center/cover;
+}
+
+/* Promo Box */
+.holiday-promo {
+  max-width: 600px;
+  margin-top: 42px;
+  padding: 1.5rem 6.8rem 2.5rem 3rem;
+  background-color: #4a7c59;
+  color: #fff;
+}
+
+.holiday-promo h2 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 3.8rem;
+  font-weight: 800;
+  margin-bottom: -20px;
+  margin-left: -30px;
+}
+
+.holiday-promo p {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1;
+  margin-top: 20px;
+  margin-left: -30px;
+}
+
+.holiday-promo ul {
+  margin-top: 20px;
+  margin-left: -7px;
+}
+
+.holiday-promo ul li {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+/* Right Drinks Container */
+.holiday-drinks {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+  position: relative;
+  width: 520px;
+}
+
+.drink-card {
+  position: absolute;
+  width: 395px;
+  height: 345px;
+  padding: 10px;
+  border: 8px dashed #fff;
+  border-radius: 50px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+
+.drink-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect  */
+.drink-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+}
+
+/* Active effect */
+.drink-card:active {
+  transform: scale(1.1);
+  box-shadow: 0 15px 32px rgba(0,0,0,0.55);
+}
+
+.drink-card.red {
+  top: -235px;               
+  left: 75px;
+  z-index: 30;           
+}
+
+.drink-card.yellow {
+  top: -235px;            
+  left: 547px;            
+  z-index: 20;
+}
+
+.drink-card.green {
+  top:  -13px;            
+  left: 300px;            
+  z-index: 40;          
+}
+
+.drink-card h3 {
+  font-family: 'Rasa', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.drink-card.red p {
+  width: 200px;
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.9rem;
+  font-weight: 100;
+  line-height: 1.8;
+  text-align: justify;
+  opacity: 0.9;
+  margin-top: -10px;
+}
+
+.drink-card.yellow p {
+  width: 210px;
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.9rem;
+  font-weight: 100;
+  line-height: 1.8;
+  text-align: justify;
+  opacity: 0.9;
+  margin-left: 140px;
+  margin-top: -14px;
+}
+
+.drink-card.green p {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.9rem;
+  font-weight: 100;
+  line-height: 1.8;
+  text-align: justify;
+  opacity: 0.9;
+  margin-left: 10px;
+  margin-top: 7px;
+}
+
+/* Drink image */
+.holiday-drinks .drink-card img {
+  width: 160px;
+  height: auto;
+  margin: 12px 0;
+  border-radius: 12px;
+}
+
+/* Background color classes */
+.drink-card.red   { background-color: #b22222; }
+.drink-card.yellow{ background-color: #cfae3d; }
+.drink-card.green { background-color: #0C5F40; }
+
+/* New Section */
+.extended-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 100vh;
+  padding: 200px 0 80px 60px;
+  background: url("../images/home/third_background.png") no-repeat center center/cover;
+}
+
+.extended-left {
+  flex: 1;
+  margin-top: -40px;
+}
+
+.extended-left h2 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 65px;
+  font-weight: 900;
+  color: #fff;
+  text-align: left;
+}
+
+.extended-left p {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 19px;
+  font-weight: 100;
+  line-height: 1.5;
+  color: #fff;
+  text-align: justify;
+  max-width: 840px;
+  margin-bottom: 70px;
+  opacity: 0.9;
+}
+
+.extended-left hr {
+  border: none;
+  height: 0.5px;
+  width: 860px;
+  margin: 0 0 20px 0;
+  background-color: #fff;
+}
+
+.extended-left h3 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 65px;
+  font-weight: 900;
+  color: #fff;
+  text-align: left;
+  margin-bottom: 20px;
+}
+.hours {
+  margin-left: 20px;
+}
+
+.hours li {
+  font-family: 'Poppins', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #fff;
+  margin-top: 5px;
+  margin-left: 40px;
+}
+
+.extended-right {
+  flex: 0 0 525px;
+  margin-top: -55px;
+}
+
+.location-box {
+  padding: 5px;
+  background-color: #4a7c59;
+}
+
+.location-box h4 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 62px;
+  font-weight: 500;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+}
+
+.location-image {
+  display: block;
+  width: 375px;
+  margin: 25px auto 0 auto;
+}
+
+.location-image {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.location-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.5);
+}
+
+/* Click/active effect */
+.location-image:active {
+  transform: scale(1.1);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.55);
+}
+
+  /* Footer Base */
+  .footer {
+    background: #7C614A;
+    color: #fff;
+    font-family: 'Abhaya Libre', serif;
+    padding: 40px 0px 0px 0px;
+    margin-top: -80px;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: start;
+  }
+
+  /* Logo + Welcome */
+  .footer-welcome {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .footer-logo-big {
+    width: 174px;
+    height:160px;
+    border-radius: 24px;
+    margin-left: -120px;
+    margin-bottom: 10px;
+    margin-right: 13px;
+  }
+  .footer-welcome h2 {
+    margin-bottom: -10px;
+    font-size: 38px;
+    font-weight: 100;
+  }
+  .footer-welcome p {
+    margin-right: 12px;
+    font-family: "Poppins", sans-serif;
+    font-size: 11.5px;
+    opacity: 0.5;
+    font-weight: 200;
+  }
+  .footer-welcome input {
+    text-align: left;
+    margin-top: 10px;
+    padding: 16px;
+    font-size: 17px;
+    width: 345px;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+  }
+
+  .footer-welcome input::placeholder {
+    font-family: "Poppins", sans-serif;
+    color: #fff;  
+    opacity: 0.6;   
+  }
+
+  /* Contact & Socials */
+  .footer h3 {
+    margin-bottom: 10px;
+    font-size: 38px;
+    font-weight: 100;
+  }
+
+  .footer-box p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+  }
+
+  .footer-box.contact{
+    margin-left: 45px;
+  }
+  .footer-box.contact ul {
+    list-style: disc;     
+    padding-left: 30px;   
+    margin: 0;
+  }
+
+  .footer-box.socials {
+    margin-left: 100px;
+  }
+
+  .footer-box.socials ul {
+    list-style: none;
+    margin-top: -11px;    
+    margin-bottom: -30px 
+  }
+
+  .footer-box.contact li {
+    margin-bottom: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 17.5px;
+    font-weight: 100;
+    text-align: justify;
+    line-height: 1.6;
+    width: 320px;
+  }
+
+  .footer-box.socials li {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.4;   
+    font-weight: 100;   
+    display: flex;      
+    text-align: center;
+    align-items: center;
+    gap: 8px;           
+  }
+
+  .footer-box.socials li.facebook img {
+    width: 60px;
+  }
+
+  .footer-box.socials li.instagram img {
+    margin-top: 10px;
+    margin-left: 3px;
+    width: 55px;
+  }
+
+  .footer-box.socials li.twitter img {
+    width: 80px;
+    margin-left: -10px;
+  }
+
+  /* Bottom */
+  .footer-bottom {
+    text-align: left;
+    padding-top: 10px;
+    margin-left: -148px;
+    margin-top: -20px;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+  }
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 10px;    
+    width: 100%;
+    height: auto;
+  }
+
+  .logo {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .logo img {
+    height: 30px;
+    display: block;       
+    border-radius: 8px;
+    border: 1.5px solid #000;
+  }
+
+  .nav-links {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0;              
+    margin: 0;            
+  }
+
+  .nav-links a {
+    font-size: 12px;
+    padding: 2px 4px;
+  }
+
+  .nav-links li.search img {
+    height: 15px; 
+    width: 15px;  
+    margin-right: -15px; 
+  }
+
+  .nav-links li.account img {
+    height: 20px; 
+    width: auto;
+    margin-left: -10px; 
+    }
+
+  /* Hero */
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding: 40px 15px; 
+    margin-top: -20px; 
+    height: auto;         
+  }
+
+  .hero-content h1 {
+    font-size: 28px;      
+    margin: 0 0 10px;
+  }
+
+  .hero-content p {
+    font-size: 16px;      
+    line-height: 1.4;    
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: row;      
+    justify-content: flex-start; 
+    gap: 8px;
+    width: auto;               
+    margin-left: 0;           
+    align-self: flex-start;    
+    margin-top: -30px;   
+  }
+
+  .buttons .btn {
+    font-size: 6px;
+    padding: 4px 5px;
+    width: auto;
+  }
+
+/* Holiday Section Wrapper */
+.holiday-section {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;
+  gap: 30px;
+
+  width: 100%;      
+  background: url("../images/home/second_bg.png") no-repeat center top; 
+  background-size: cover;  
+  background-attachment: fixed; 
+  padding: 40px 0;          
+  box-sizing: border-box;   
+}
+
+/* Promo box stays full width on top */
+.holiday-promo {
+  max-width: 100%;
+  width: 500px;
+  height: 150px;
+  padding: 1.0rem 1.5rem;
+  background-color: #4a7c59;
+  color: #fff;
+  text-align: left;
+  margin-left: 0px;
+}
+
+.holiday-promo h2 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 2.0rem;
+  font-weight: 800;
+  margin-bottom: -20px;
+  margin-left: 12px;
+}
+
+.holiday-promo p {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.7rem;
+  line-height: 1.5;
+  text-align: left;
+  margin-left: 16px;
+}
+
+.holiday-promo ul li {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  text-align: left;
+  margin-left: 60px;
+}
+
+/* Drinks stack below */
+.holiday-drinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.drink-card {
+  width: 330px; 
+  height: 265px;                
+  padding: 10px;          
+  border: 6px dashed #fff;
+  border-radius: 30px;     
+  text-align: center;
+  position: static;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25); 
+}
+
+.drink-card h3 {
+  font-size: 1.0rem;       
+  margin-bottom: 0px;
+}
+
+.drink-card p {
+  font-size: 0.85rem;     
+  line-height: 1.4;
+  text-align: center;
+  margin-top: 6px;
+}
+
+.holiday-drinks .drink-card img {
+  width: 140px;
+  height: 120px;
+  margin: 10px auto;
+}
+
+.drink-card.red p {
+  width: 300px;
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.8rem;
+  font-weight: 100;
+  line-height: 1.8;
+  text-align: justify;
+  opacity: 0.9;
+  margin-top: -10px;
+}
+
+.drink-card.yellow p {
+  width: 300px;
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.8rem;
+  font-weight: 100;
+  line-height: 1.8;
+  text-align: justify;
+  opacity: 0.9;
+  margin-left: 0px;
+  margin-top: -14px;
+}
+
+.drink-card.green p {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 0.8rem;
+  font-weight: 100;
+  line-height: 1.8;
+  text-align: justify;
+  opacity: 0.9;
+  margin-left: 10px;
+  margin-top: -10px;
+}
+
+/* Keep your background colors */
+.drink-card.red   { background-color: #b22222; }
+.drink-card.yellow{ background-color: #cfae3d; }
+.drink-card.green { background-color: #0C5F40; }
+
+.extended-section {
+    flex-direction: column;       
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px 60px;    
+    gap: 30px;                    
+    min-height: auto;
+    text-align: center;          
+  }
+
+  .extended-left {
+    margin-top: 0;
+  }
+
+  .extended-left h2,
+  .extended-left h3 {
+    font-size: 32px;            
+    text-align: center;
+  }
+
+  .extended-left p {
+    font-size: 14px;             
+    max-width: 100%;              
+    margin-bottom: 30px;
+    text-align: justify;
+  }
+
+  .extended-left hr {
+    width: 100%;                  
+    margin: 20px auto;
+  }
+
+  .hours li {
+    font-size: 16px;
+    margin-left: 0;               
+    text-align: center;
+  }
+
+  .extended-right {
+    flex: unset;
+    width: 100%;                  
+    margin-top: 0;
+  }
+
+  .location-box h4 {
+    font-size: 28px;             
+  }
+
+  .location-image {
+    width: 50%;                   
+    max-width: 300px;
+  }
+
+/* FOOTER  */
+  .footer {
+    padding: 30px 20px;
+    margin-top: 0;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+
+  /* Logo + Welcome */
+  .footer-welcome {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    grid-column: 1 / -1;
+    order: 1;
+  }
+
+  .footer-logo-big {
+    margin: 0 auto 10px auto;
+    width: 90px;
+    height: 80px;
+    border-radius: 5px;
+  }
+
+  .footer-welcome h2 {
+    font-size: 35px;
+    margin-bottom: -7px;
+  }
+
+  .footer-welcome p {
+    font-size: 10px;
+    margin: 0 auto;
+    max-width: 300px;
+  }
+
+  .footer-welcome input {
+    width: 80%;
+    max-width: 350px;
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  /* Contact & Socials */
+  .footer h3 {
+    font-size: 28px;
+  }
+
+  .footer-box.contact {
+    margin-left: 0;
+    text-align: left;
+    width: 100%;
+    order: 2;
+    grid-column: 1 / 2;
+  }
+
+  .footer-box.socials {
+    order: 3;
+    grid-column: 2 / 3;
+    margin-left: 0;
+    text-align: right;
+    width: 100%;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .footer-box.contact ul {
+    padding-left: 18px;
+    text-align: left;
+    display: inline-block;
+    align-items: flex-end;
+  }
+
+  .footer-box.contact li {
+    width: auto;
+    font-size: 10px;
+  }
+
+  .footer-box.socials ul {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;   
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .footer-box.socials li {
+    font-size: 10px;
+    justify-content: flex-end;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;  
+    width: 100%;
+  }
+
+  .footer-box.socials li img {
+    width: 40px !important;
+    margin: 1 !important;
+    display: block;
+    width: 40px !important;      
+    height: auto;
+    margin: 0 !important;
+  }
+
+  .footer-box.socials ul li:nth-child(1) {  
+  margin-left: -2px;      
+}
+
+.footer-box.socials ul li:nth-child(2) {   
+  margin-left: 1px;    
+}
+
+.footer-box.socials ul li:nth-child(3) {   
+  margin-left: -6px;     
+}
+
+  .footer-box.socials li.facebook img { width: 25px !important; }
+  .footer-box.socials li.instagram img { width: 20px !important; }
+  .footer-box.socials li.twitter img { width: 35px !important; }
+
+  /* Bottom */
+  .footer-bottom {
+  width: 100%;
+  text-align: center;
+  margin: 20px 0 0 0;
+  font-size: 10px;  
+  padding-top: 10px;
+  grid-column: 1 / -1;
+  order: 99;
+  }
+}
+
